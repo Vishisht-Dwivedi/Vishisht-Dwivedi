@@ -1,0 +1,90 @@
+{
+  "username": "Vishisht-Dwivedi",
+  "name": "Vishisht Dwivedi",
+  "about": "Software engineer focused on low-level systems, networking, and distributed backends.",
+  "education": "B.Tech CSE '28 IIIT Bhopal",
+  "open_source": "AIR 81 @ SSoC",
+  "competitive_programming": "ACM ICPC Regionalist '25, Knight(1900+) on Leetcode",
+  "location": "India",
+  "website": "https://github.com/Vishisht-Dwivedi",
+  "tiles": [
+    {
+      "file": "portfolio",
+      "title": "GitHub",
+      "subtitle": "Repositories and open source work",
+      "footer": "github.com/Vishisht-Dwivedi",
+      "url": "https://github.com/Vishisht-Dwivedi?tab=repositories"
+    },
+    {
+      "file": "linkedin",
+      "title": "LinkedIn",
+      "subtitle": "Experience and professional updates",
+      "footer": "View professional profile",
+      "url": "https://www.linkedin.com/in/vishisht-dwivedi-066004311"
+    },
+    {
+      "file": "contact",
+      "title": "Contact",
+      "subtitle": "Software engineering opportunities",
+      "footer": "public.vishisht.dwivedi@gmail.com",
+      "url": "mailto:public.vishisht.dwivedi@gmail.com"
+    },
+    {
+      "file": "leetcode",
+      "title": "Leetcode",
+      "subtitle": "DSA",
+      "footer": "View Leetcode profile",
+      "url": "https://leetcode.com/u/vishisht-dwivedi"
+    }
+  ],
+  "repos": [
+    {
+      "slug": "Velora",
+      "title": "Velora",
+      "category": "SYSTEMS / NETWORKING",
+      "description": "A high-performance event-driven messaging engine in C, built on nonblocking TCP sockets and epoll event loops.",
+      "tags": [
+        "C",
+        "epoll",
+        "TCP"
+      ],
+      "url": "https://github.com/Vishisht-Dwivedi/Velora"
+    },
+    {
+      "slug": "KairosAE",
+      "title": "KairosAE",
+      "category": "SYSTEMS / AI AGENTS",
+      "description": "A Linux-based execution environment that makes autonomous agent workloads persistent, recoverable, and manageable.",
+      "tags": [
+        "Go",
+        "Linux",
+        "Agents"
+      ],
+      "url": "https://github.com/Vishisht-Dwivedi/KairosAE"
+    },
+    {
+      "slug": "chronofs",
+      "title": "chronofs",
+      "category": "SYSTEMS / FILESYSTEMS",
+      "description": "A lightweight filesystem event tracking and snapshot daemon with a listener, built on Linux system primitives.",
+      "tags": [
+        "C",
+        "Linux",
+        "Daemon"
+      ],
+      "url": "https://github.com/Vishisht-Dwivedi/chronofs"
+    },
+    {
+      "slug": "Sermocino",
+      "title": "Sermocino",
+      "category": "FULL STACK / REALTIME",
+      "description": "A scalable meeting and chat system that analyzes how ideas propagate during conversations.",
+      "tags": [
+        "TypeScript",
+        "Realtime",
+        "Full stack"
+      ],
+      "url": "https://github.com/Vishisht-Dwivedi/Sermocino"
+    }
+  ]
+}
